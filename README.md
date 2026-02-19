@@ -1,0 +1,1 @@
+# AuthMe-Hide-Coords
